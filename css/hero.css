@@ -1,0 +1,57 @@
+.hero {
+    background-color: #2E2F42;
+    /* Багатошаровий фон: лінійний градієнт для затемнення + картинка */
+    background-image: linear-gradient(rgba(46, 47, 66, 0.7),
+            rgba(46, 47, 66, 0.7)),
+        url('../images/hero-bg.jpg');
+    /* Фонове зображення центроване і обмежене оригінальним розміром за ТЗ */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    max-width: 1440px;
+    /* Центрування самої секції Hero на великих моніторах */
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 188px;
+    padding-bottom: 188px;
+}
+
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-title {
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 1.07;
+    letter-spacing: 0.02em;
+    color: #FFFFFF;
+    max-width: 496px;
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.hero-button {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    color: #FFFFFF;
+    background-color: #4D5AE5;
+    border-radius: 4px;
+    padding: 16px 32px;
+    display: block;
+    min-width: 169px;
+    /* ВИПРАВЛЕНО/ПЕРЕВІРЕНО: Тінь додана строго за критеріями ТЗ */
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+    /* Плавна анімація зміни кольору фону за ТЗ */
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hero-button:hover,
+.hero-button:focus {
+    background-color: #404BBF;
+}

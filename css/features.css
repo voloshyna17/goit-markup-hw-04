@@ -1,0 +1,45 @@
+.features-list {
+    display: flex;
+    gap: 24px;
+}
+
+.features-item {
+    /* Розрахунок ширини для 4-х елементів у рядку з урахуванням зазорів по 24px */
+    flex-basis: calc((100% - 3 * 24px) / 4);
+}
+
+/* Контейнер для SVG-іконки переваг */
+.features-icon-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* ВИПРАВЛЕНО: Задаємо фіксовані декоративні властивості обгортки за ТЗ */
+    height: 112px;
+    background-color: #F4F4FD;
+    border: 1px solid #8E8F99;
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
+
+/* Сама SVG-іконка */
+.features-icon {
+    /* ВИПРАВЛЕНО: Обмежуємо розміри самої іконки до 64x64, щоб вона центрувалася, а не займала всю обгортку */
+    width: 64px;
+    height: 64px;
+}
+
+.features-subtitle {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    color: #2E2F42;
+    margin-bottom: 8px;
+}
+
+.features-text {
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
+}
